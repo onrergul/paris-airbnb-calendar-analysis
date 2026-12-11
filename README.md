@@ -49,8 +49,8 @@ Use the Workintech listing and calendar tables with one row per listing and one 
 - [07_host_response.sql](sql/07_host_response.sql)
 - [08_concentration.sql](sql/08_concentration.sql)
 
-## Dashboard
+## Presentation
 
-[Open the original Looker Studio dashboard](https://datastudio.google.com/s/rLEq60ISyKU). Google may prompt for sign-in. The original dashboard uses legacy labels including “Total Revenue” and “Booked Nights.” The definitions above explain what the underlying calendar data measures.
+[Download the Paris Airbnb calendar analysis (PowerPoint, English)](presentation/airbnb-paris-calendar-analysis-en.pptx)
 
 Analysis by Onur Ergül.
