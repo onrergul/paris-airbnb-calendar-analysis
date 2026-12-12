@@ -49,8 +49,20 @@ Use the Workintech listing and calendar tables with one row per listing and one 
 - [07_host_response.sql](sql/07_host_response.sql)
 - [08_concentration.sql](sql/08_concentration.sql)
 
-## Presentation
+## Dashboard & Presentation
 
-[Download the Paris Airbnb calendar analysis (PowerPoint, English)](presentation/airbnb-paris-calendar-analysis-en.pptx)
+### Interactive Dashboard | Looker Studio
+
+Explore calendar availability, nightly asking prices, monthly trends,
+host response times, and listing segments across 500 Paris Airbnb listings.
+
+- [View the Interactive Dashboard](https://datastudio.google.com/s/isMlrrzRRAM)
+- [Download the Dashboard (PDF)](dashboard/airbnb-paris-dashboard-en.pdf)
+
+### Case Study Presentation
+
+- [Download the Case Study (PowerPoint)](presentation/airbnb-paris-calendar-analysis-en.pptx)
+
+---
 
 Analysis by Onur Ergül.
